@@ -1,7 +1,51 @@
 {
   "field": "pages",
   "label": "页数",
-  "type": "string",
-  "placeholder": "例如: >100, <50, =200",
-  "items": []
+  "items": [
+    {
+      "id": "",
+      "type": "pages",
+      "name": ">100",
+      "slug": ">100",
+      "url": "/search?q=pages%3A>100",
+      "count": "",
+      "description": ""
+    },
+    {
+      "id": "",
+      "type": "pages",
+      "name": ">=100",
+      "slug": ">=100",
+      "url": "/search?q=pages%3A>%3D100",
+      "count": "",
+      "description": ""
+    },
+    {
+      "id": "",
+      "type": "pages",
+      "name": "<100",
+      "slug": "<100",
+      "url": "/search?q=pages%3A<100",
+      "count": "",
+      "description": ""
+    },
+    {
+      "id": "",
+      "type": "pages",
+      "name": "<=100",
+      "slug": "<=100",
+      "url": "/search?q=pages%3A<%3D100",
+      "count": "",
+      "description": ""
+    },
+    {
+      "id": "",
+      "type": "pages",
+      "name": "100",
+      "slug": "100",
+      "url": "/search?q=pages%3A100",
+      "count": "",
+      "description": ""
+    }
+  ]
 }

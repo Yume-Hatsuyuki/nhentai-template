@@ -1,0 +1,33 @@
+{
+  "field": "category",
+  "label": "类型",
+  "items": [
+    {
+      "id": 33172,
+      "type": "category",
+      "name": "doujinshi",
+      "slug": "doujinshi",
+      "url": "/category/doujinshi/",
+      "count": 499452,
+      "description": ""
+    },
+    {
+      "id": 33173,
+      "type": "category",
+      "name": "manga",
+      "slug": "manga",
+      "url": "/category/manga/",
+      "count": 135888,
+      "description": ""
+    },
+    {
+      "id": 153091,
+      "type": "category",
+      "name": "misc",
+      "slug": "misc",
+      "url": "/category/misc/",
+      "count": 2,
+      "description": ""
+    }
+  ]
+}

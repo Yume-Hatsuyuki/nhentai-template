@@ -1,7 +1,51 @@
 {
   "field": "uploaded",
   "label": "上传时间",
-  "type": "string",
-  "placeholder": "例如: >7d, <30d, =2026-01-01",
-  "items": []
+  "items": [
+    {
+      "id": "",
+      "type": "uploaded",
+      "name": "<7d",
+      "slug": "<7d",
+      "url": "/search?q=uploaded%3A<7d",
+      "count": "",
+      "description": ""
+    },
+    {
+      "id": "",
+      "type": "uploaded",
+      "name": "<=7d",
+      "slug": "<=7d",
+      "url": "/search?q=uploaded%3A<%3D7d",
+      "count": "",
+      "description": ""
+    },
+    {
+      "id": "",
+      "type": "uploaded",
+      "name": ">7d",
+      "slug": ">7d",
+      "url": "/search?q=uploaded%3A>7d",
+      "count": "",
+      "description": ""
+    },
+    {
+      "id": "",
+      "type": "uploaded",
+      "name": ">=7d",
+      "slug": ">=7d",
+      "url": "/search?q=uploaded%3A>%3D7d",
+      "count": "",
+      "description": ""
+    },
+    {
+      "id": "",
+      "type": "uploaded",
+      "name": "7d",
+      "slug": "7d",
+      "url": "/search?q=uploaded%3A7d",
+      "count": "",
+      "description": ""
+    }
+  ]
 }

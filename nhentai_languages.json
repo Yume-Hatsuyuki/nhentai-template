@@ -1,0 +1,132 @@
+{
+  "field": "language",
+  "label": "语言",
+  "items": [
+    {
+      "id": 6346,
+      "type": "language",
+      "name": "japanese",
+      "slug": "日语",
+      "url": "/language/japanese/",
+      "count": 336223,
+      "description": ""
+    },
+    {
+      "id": 17249,
+      "type": "language",
+      "name": "translated",
+      "slug": "翻译版",
+      "url": "/language/translated/",
+      "count": 277234,
+      "description": ""
+    },
+    {
+      "id": 29963,
+      "type": "language",
+      "name": "chinese",
+      "slug": "中文",
+      "url": "/language/chinese/",
+      "count": 156651,
+      "description": ""
+    },
+    {
+      "id": 12227,
+      "type": "language",
+      "name": "english",
+      "slug": "英语",
+      "url": "/language/english/",
+      "count": 144581,
+      "description": "A work made in or translated to English."
+    },
+    {
+      "id": 145695,
+      "type": "language",
+      "name": "ukrainian",
+      "slug": "乌克兰语",
+      "url": "/language/ukrainian/",
+      "count": 6,
+      "description": ""
+    },
+    {
+      "id": 165194,
+      "type": "language",
+      "name": "textless",
+      "slug": "无文字",
+      "url": "/language/textless/",
+      "count": 3,
+      "description": "The lack of language or story to read in a given work."
+    },
+    {
+      "id": 160067,
+      "type": "language",
+      "name": "hebrew",
+      "slug": "希伯来语",
+      "url": "/language/hebrew/",
+      "count": 2,
+      "description": ""
+    },
+    {
+      "id": 141693,
+      "type": "language",
+      "name": "arabic",
+      "slug": "阿拉伯语",
+      "url": "/language/arabic/",
+      "count": 2,
+      "description": ""
+    },
+    {
+      "id": 165826,
+      "type": "language",
+      "name": "textless narrative",
+      "slug": "无文字叙事",
+      "url": "/language/textless-narrative/",
+      "count": 1,
+      "description": ""
+    },
+    {
+      "id": 163209,
+      "type": "language",
+      "name": "khmer",
+      "slug": "高棉语",
+      "url": "/language/khmer/",
+      "count": 1,
+      "description": ""
+    },
+    {
+      "id": 158626,
+      "type": "language",
+      "name": "romanian",
+      "slug": "罗马尼亚语",
+      "url": "/language/romanian/",
+      "count": 1,
+      "description": ""
+    },
+    {
+      "id": 156976,
+      "type": "language",
+      "name": "greek",
+      "slug": "希腊语",
+      "url": "/language/greek/",
+      "count": 1,
+      "description": ""
+    },
+    {
+      "id": 145530,
+      "type": "language",
+      "name": "turkish",
+      "slug": "土耳其语",
+      "url": "/language/turkish/",
+      "count": 1,
+      "description": ""
+    },
+    {
+      "id": 142066,
+      "type": "language",
+      "name": "czech",
+      "slug": "捷克语",
+      "url": "/language/czech/",
+      "count": 1,
+      "description": ""
+    }
+  ]
+}

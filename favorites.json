@@ -1,7 +1,51 @@
 {
   "field": "favorites",
   "label": "收藏数",
-  "type": "string",
-  "placeholder": "例如: >5000, <1000",
-  "items": []
+  "items": [
+    {
+      "id": "",
+      "type": "favorites",
+      "name": ">100",
+      "slug": ">100",
+      "url": "/search?q=favorites%3A>100",
+      "count": "",
+      "description": ""
+    },
+    {
+      "id": "",
+      "type": "favorites",
+      "name": ">=100",
+      "slug": ">=100",
+      "url": "/search?q=favorites%3A>%3D100",
+      "count": "",
+      "description": ""
+    },
+    {
+      "id": "",
+      "type": "favorites",
+      "name": "<100",
+      "slug": "<100",
+      "url": "/search?q=favorites%3A<100",
+      "count": "",
+      "description": ""
+    },
+    {
+      "id": "",
+      "type": "favorites",
+      "name": "<=100",
+      "slug": "<=100",
+      "url": "/search?q=favorites%3A<%3D100",
+      "count": "",
+      "description": ""
+    },
+    {
+      "id": "",
+      "type": "favorites",
+      "name": "100",
+      "slug": "100",
+      "url": "/search?q=favorites%3A100",
+      "count": "",
+      "description": ""
+    }
+  ]
 }
